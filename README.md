@@ -101,7 +101,7 @@ Open `index.html` in your browser or use the VS Code Live Server extension.
 
 **μLearn ID:** thoufeek.t@mulearn
 
-**Demo:**[ Your GitHub Profile URL](https://nexora-saas-sigma.vercel.app/)
+**Github:**[ Your GitHub Profile URL](https://github.com/thoufeekt361/nexora-saas))
 
 ## 📄 License
 
