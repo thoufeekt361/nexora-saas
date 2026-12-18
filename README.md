@@ -97,11 +97,11 @@ Open `index.html` in your browser or use the VS Code Live Server extension.
 
 ## 👨‍💻 Developer
 
-**Name:** Your Name
+**Name:** Thoufeek T
 
-**μLearn ID:** Your μID
+**μLearn ID:** thoufeek.t@mulearn
 
-**GitHub:** Your GitHub Profile URL
+**Demo:**[ Your GitHub Profile URL](https://nexora-saas-sigma.vercel.app/)
 
 ## 📄 License
 
