@@ -6,7 +6,7 @@ NEXORA is a fictional SaaS platform designed to showcase a professional business
 
 ## 🌐 Live Demo
 
-**Live Website:** Add your deployed website URL here.
+**Live Website:** [Add your deployed website URL here.](https://nexora-saas-sigma.vercel.app/)
 
 ## 📌 Project Overview
 
